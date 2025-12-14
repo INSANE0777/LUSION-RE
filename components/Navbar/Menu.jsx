@@ -67,7 +67,7 @@ const Menu = ({ open, onOutsideClick }) => {
               <div>•</div>
             </div>
             <div className="py-3">
-              <Link href={"/about"}>ABOUT US</Link>
+              <Link href={"/aboutt"}>ABOUT US</Link>
             </div>
             <div className="py-3">
               <Link href="/projects">PROJECTS</Link>
