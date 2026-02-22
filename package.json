@@ -24,7 +24,7 @@
     "gsap": "^3.12.5",
     "lamina": "^1.1.23",
     "lil-gui": "^0.20.0",
-    "next": "14.2.15",
+    "next": "14.2.35",
     "nice-color-palettes": "^4.0.0",
     "react": "^18",
     "react-dom": "^18",
